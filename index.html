@@ -408,7 +408,7 @@
   .chan .cap { margin-top: 16px; font-size: 0.88rem; color: rgba(255, 255, 255, 0.92); }
 
   /* ── 구매처 ── */
-  .shops { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .shops { display: grid; gap: 10px; }
   .shop-group {
     border: 1px solid var(--edge); border-radius: var(--r-sm);
     padding: 24px 24px 26px;
@@ -418,7 +418,7 @@
     padding-bottom: 14px; margin-bottom: 16px;
     border-bottom: 1px solid var(--line);
   }
-  .shop-list { display: grid; gap: 8px; }
+  .shop-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .shop {
     display: flex; align-items: center; justify-content: space-between; gap: 14px;
     padding: 15px 18px; border-radius: 12px;
@@ -624,7 +624,7 @@
     .about { grid-template-columns: 1fr; gap: 28px; }
     .item { grid-template-columns: 1fr; gap: 4px; padding: 19px 20px; }
     .chans { grid-template-columns: 1fr; }
-    .shops { grid-template-columns: 1fr; }
+    .shop-list { grid-template-columns: 1fr; }
     .stats { grid-template-columns: 1fr; }
     .plans { grid-template-columns: 1fr; }
     .hero { padding: 56px 20px 48px; }
@@ -838,6 +838,26 @@
           </a>
           <a class="shop" href="https://shopee.sg/unijoy.sg" target="_blank" rel="noopener">
             <span><b data-en="UNIJOY SG">UNIJOY SG</b><span class="where" data-en="Shopee Singapore">Shopee 싱가포르</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+          <a class="shop" href="https://shopee.tw/favor_zc" target="_blank" rel="noopener">
+            <span><b data-en="FAVOR TW">FAVOR TW</b><span class="where" data-en="Shopee Taiwan">Shopee 대만</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+          <a class="shop" href="https://shopee.tw/unijoy22" target="_blank" rel="noopener">
+            <span><b data-en="UNIJOY TW">UNIJOY TW</b><span class="where" data-en="Shopee Taiwan">Shopee 대만</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+          <a class="shop" href="https://shopee.com.my/favor_yf.my" target="_blank" rel="noopener">
+            <span><b data-en="FAVOR MY">FAVOR MY</b><span class="where" data-en="Shopee Malaysia">Shopee 말레이시아</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+          <a class="shop" href="https://shopee.ph/favor_sb.ph" target="_blank" rel="noopener">
+            <span><b data-en="FAVOR PH">FAVOR PH</b><span class="where" data-en="Shopee Philippines">Shopee 필리핀</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+          <a class="shop" href="https://shopee.co.th/favor_yo.th" target="_blank" rel="noopener">
+            <span><b data-en="FAVOR TH">FAVOR TH</b><span class="where" data-en="Shopee Thailand">Shopee 태국</span></span>
             <span class="go" aria-hidden="true">↗</span>
           </a>
           <a class="shop" href="https://www.qoo10.jp/shop/SOOSHAUS" target="_blank" rel="noopener">
