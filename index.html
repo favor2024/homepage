@@ -407,6 +407,34 @@
   .logo-grid .logo:hover { background-color: rgba(255, 255, 255, 0.18); color: #FFF; }
   .chan .cap { margin-top: 16px; font-size: 0.88rem; color: rgba(255, 255, 255, 0.92); }
 
+  /* ── 구매처 ── */
+  .shops { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .shop-group {
+    border: 1px solid var(--edge); border-radius: var(--r-sm);
+    padding: 24px 24px 26px;
+  }
+  .shop-group .t {
+    color: var(--accent-ink);
+    padding-bottom: 14px; margin-bottom: 16px;
+    border-bottom: 1px solid var(--line);
+  }
+  .shop-list { display: grid; gap: 8px; }
+  .shop {
+    display: flex; align-items: center; justify-content: space-between; gap: 14px;
+    padding: 15px 18px; border-radius: 12px;
+    background-color: var(--tint); color: var(--ink);
+    font-weight: 500; font-size: 0.95rem; letter-spacing: -0.01em;
+    transition: background-color 0.3s var(--ease), color 0.3s var(--ease), transform 0.35s var(--ease);
+  }
+  .shop .where { display: block; margin-top: 3px; font-size: 0.82rem; color: var(--muted); transition: color 0.3s var(--ease); }
+  .shop .go { flex-shrink: 0; font-size: 0.9rem; opacity: 0.55; }
+  .shop:hover { background-color: var(--accent); color: #FFF; transform: translateX(3px); }
+  .shop:hover .where { color: rgba(255, 255, 255, 0.85); }
+  .shop:hover .go { opacity: 1; }
+  .shop.soon { background-color: transparent; border: 1px dashed var(--line); color: var(--muted); cursor: default; }
+  .shop.soon:hover { background-color: transparent; color: var(--muted); transform: none; }
+  .shop.soon .go { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 1; }
+
   /* ── 로드맵 ── */
   .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .plan {
@@ -571,6 +599,15 @@
   /* ── 반응형 ── */
   @media (min-width: 901px) { br.m { display: none; } }
 
+  @media (max-width: 1100px) and (min-width: 901px) {
+    .bar { padding: 12px 12px 12px 18px; gap: 10px; }
+    .bar .wm { font-size: 1.1rem; letter-spacing: 0.18em; text-indent: 0.18em; }
+    .bar nav { gap: 3px; }
+    .bar nav a { font-size: 0.78rem; letter-spacing: 0.03em; padding: 10px 10px; }
+    .bar nav a.fb { width: 40px; height: 40px; }
+    .bar .lang button { padding: 7px 8px; font-size: 0.6rem; letter-spacing: 0.03em; }
+  }
+
   @media (max-width: 900px) {
     body { font-size: 16.5px; }
     .panel { padding: 46px 20px 50px; border-radius: 18px; }
@@ -587,6 +624,7 @@
     .about { grid-template-columns: 1fr; gap: 28px; }
     .item { grid-template-columns: 1fr; gap: 4px; padding: 19px 20px; }
     .chans { grid-template-columns: 1fr; }
+    .shops { grid-template-columns: 1fr; }
     .stats { grid-template-columns: 1fr; }
     .plans { grid-template-columns: 1fr; }
     .hero { padding: 56px 20px 48px; }
@@ -630,6 +668,7 @@
     <a class="mono" href="#about" data-en="About">회사 소개</a>
     <a class="mono" href="#work" data-en="What we do">사업 내용</a>
     <a class="mono" href="#channels" data-en="Channels">유통 채널</a>
+    <a class="mono" href="#shops" data-en="Where to buy">구매처</a>
     <a class="mono" href="#contact" data-en="Contact">문의</a>
     <a class="mono" href="#profile" data-en="Company">회사 개요</a>
     <div class="lang" role="group" aria-label="Language / 언어">
@@ -763,10 +802,61 @@
     </div>
   </section>
 
+  <!-- ================= WHERE TO BUY ================= -->
+  <section class="panel" id="shops">
+    <div class="head reveal">
+      <span class="eyebrow mono"><i>04</i>Where to buy</span>
+      <h2 data-en="Our products are <em>a click away</em>,<br>wherever you shop.">편한 곳에서<br><em>바로 구매</em>하실 수 있습니다.</h2>
+      <p class="note" data-en="You can find our products at the stores below — our own store and Naver Smart Store at home, Shopee and Qoo10 abroad.">파보르 제품은 아래 스토어에서 만나보실 수 있습니다. 국내는 자사몰과 네이버 스마트스토어, 해외는 Shopee와 Qoo10입니다.</p>
+    </div>
+
+    <div class="shops">
+      <div class="shop-group reveal">
+        <p class="t mono">Domestic</p>
+        <div class="shop-list">
+          <a class="shop" href="https://favorofficial.com" target="_blank" rel="noopener">
+            <span><b data-en="FAVOR Official Store">파보르 공식몰</b><span class="where" data-en="favorofficial.com">favorofficial.com</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+          <a class="shop" href="https://smartstore.naver.com/_favor" target="_blank" rel="noopener">
+            <span><b data-en="The:Cor">더코르</b><span class="where" data-en="Naver Smart Store">네이버 스마트스토어</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+          <a class="shop" href="https://smartstore.naver.com/onemoreplus" target="_blank" rel="noopener">
+            <span><b data-en="One More Plus">하나더플러스</b><span class="where" data-en="Naver Smart Store">네이버 스마트스토어</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="shop-group reveal d1">
+        <p class="t mono">Global</p>
+        <div class="shop-list">
+          <a class="shop" href="https://shopee.sg/favor_.sg" target="_blank" rel="noopener">
+            <span><b data-en="FAVOR SG">FAVOR SG</b><span class="where" data-en="Shopee Singapore">Shopee 싱가포르</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+          <a class="shop" href="https://shopee.sg/unijoy.sg" target="_blank" rel="noopener">
+            <span><b data-en="UNIJOY SG">UNIJOY SG</b><span class="where" data-en="Shopee Singapore">Shopee 싱가포르</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+          <a class="shop" href="https://www.qoo10.jp/shop/SOOSHAUS" target="_blank" rel="noopener">
+            <span><b data-en="SOOSHAUS">SOOSHAUS</b><span class="where" data-en="Qoo10 Japan">Qoo10 재팬</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+          <span class="shop soon">
+            <span><b data-en="Amazon US">아마존 US</b><span class="where" data-en="Listing in preparation">입점 준비 중</span></span>
+            <span class="go" data-en="Soon">준비 중</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= ROADMAP ================= -->
   <section class="panel" id="roadmap">
     <div class="head reveal">
-      <span class="eyebrow mono"><i>04</i>Roadmap</span>
+      <span class="eyebrow mono"><i>05</i>Roadmap</span>
       <h2 data-en="Reaching more people,<br><em>reaching further</em>.">더 많이, 더 멀리<br><em>닿기 위해</em>.</h2>
     </div>
 
@@ -809,7 +899,7 @@
   <!-- ================= CONTACT ================= -->
   <section class="panel contact" id="contact">
     <div class="head reveal">
-      <span class="eyebrow mono"><i>05</i>Contact</span>
+      <span class="eyebrow mono"><i>06</i>Contact</span>
       <h2 data-en="We keep <em>many paths</em> open<br>for working together.">함께 할 수 있는<br><em>많은 길</em>을 열어두었습니다.</h2>
       <p class="lead" data-en="Brand supply proposals, channel partnerships, <br class=&quot;m&quot;>or anything else at all.<br>We reply within three business days.">
         브랜드 공급 제안, 채널 제휴, <br class="m">그 밖의 무엇이든 좋습니다.<br>
@@ -854,7 +944,7 @@
   <section class="panel profile" id="profile">
   <section class="spec reveal" aria-label="회사 개요">
       <button class="cap mono" type="button" id="specToggle" aria-expanded="false" aria-controls="specBody">
-        <span><i>06</i>Company Profile</span>
+        <span><i>07</i>Company Profile</span>
         <span class="capr"><b>FAVOR</b><i class="chev" aria-hidden="true"></i></span>
       </button>
       <dl id="specBody" hidden>
