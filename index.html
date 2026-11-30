@@ -385,7 +385,7 @@
   .dark .eyebrow { background-color: rgba(255, 255, 255, 0.2); color: #FFF; }
   .dark .eyebrow i { color: rgba(255, 255, 255, 0.74); }
   .dark .head .note { color: rgba(255, 255, 255, 0.92); }
-  .chans { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .chans { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; align-items: start; }
   .chan {
     background-color: rgba(255, 255, 255, 0.14);
     border-radius: var(--r-sm); padding: 24px 24px 26px;
@@ -404,7 +404,9 @@
     color: rgba(255, 255, 255, 0.88);
     transition: background-color 0.3s var(--ease), color 0.3s var(--ease);
   }
-  .logo-grid .logo:hover { background-color: rgba(255, 255, 255, 0.18); color: #FFF; }
+  .logo-grid .logo { cursor: pointer; }
+  .logo-grid .logo:hover { background-color: rgba(255, 255, 255, 0.26); color: #FFF; }
+  .logo-grid .logo:focus-visible { outline: 2px solid #FFF; outline-offset: 3px; }
   .chan .cap { margin-top: 16px; font-size: 0.88rem; color: rgba(255, 255, 255, 0.92); }
 
   /* ── 구매처 ── */
@@ -778,25 +780,25 @@
       <div class="chan reveal">
         <p class="t mono">Domestic</p>
         <div class="logo-grid">
-          <span class="logo">Smart Store</span>
-          <span class="logo">Coupang</span>
-          <span class="logo">11st</span>
-          <span class="logo">Favor Mall</span>
+          <a class="logo" href="#shops">Smart Store</a>
+          <a class="logo" href="#shops">Coupang</a>
+          <a class="logo" href="#shops">11st</a>
+          <a class="logo" href="#shops">Favor Mall</a>
         </div>
         <p class="cap" data-en="We run our own mall and sell on Korea’s major open marketplaces.">자사몰 운영 및 국내 주요 오픈마켓에 입점해 있습니다.</p>
       </div>
       <div class="chan reveal d1">
         <p class="t mono">Global</p>
         <div class="logo-grid">
-          <span class="logo">Shopee</span>
-          <span class="logo">Qoo10</span>
+          <a class="logo" href="#shops">Shopee</a>
+          <a class="logo" href="#shops">Qoo10</a>
         </div>
         <p class="cap" data-en="We sell on multinational platforms centred on Southeast Asia and Japan.">동남아시아와 일본을 중심으로 한 다국적 플랫폼에서 판매합니다.</p>
       </div>
     </div>
 
     <div class="stats">
-      <div class="stat reveal"><span class="n" data-to="10">0</span><p class="k" data-en="Sales channels in operation">운영 중인 판매 채널</p><p class="d" data-en="Korean marketplaces, our own mall and global platforms">국내 오픈마켓과 자사몰, 해외 플랫폼</p></div>
+      <div class="stat reveal"><span class="n" data-to="10" data-suffix="+">0</span><p class="k" data-en="Sales channels in operation">운영 중인 판매 채널</p><p class="d" data-en="Korean marketplaces, our own mall and global platforms">국내 오픈마켓과 자사몰, 해외 플랫폼</p></div>
       <div class="stat reveal d1"><span class="n" data-to="3">0</span><p class="k" data-en="Licences held">보유한 등록 · 신고</p><p class="d" data-en="Cosmetics Distributor · Health Functional Food Sales · Mail-order Sales">화장품책임판매업 · 건강기능식품판매업 · 통신판매업</p></div>
       <div class="stat reveal d2"><span class="n" data-to="30" data-suffix="+">0</span><p class="k" data-en="Brands we work with">함께 하는 브랜드</p><p class="d" data-en="Cosmetic brands we select, purchase and sell">선별해 매입하고 판매하는 화장품 브랜드</p></div>
     </div>
@@ -807,7 +809,7 @@
     <div class="head reveal">
       <span class="eyebrow mono"><i>04</i>Where to buy</span>
       <h2 data-en="Our products are <em>a click away</em>,<br>wherever you shop.">편한 곳에서<br><em>바로 구매</em>하실 수 있습니다.</h2>
-      <p class="note" data-en="You can find our products at the stores below — our own store and Naver Smart Store at home, Shopee and Qoo10 abroad.">파보르 제품은 아래 스토어에서 만나보실 수 있습니다. 국내는 자사몰과 네이버 스마트스토어, 해외는 Shopee와 Qoo10입니다.</p>
+      <p class="note" data-en="You can find our products at the stores below — our own store and Korea’s open marketplaces at home, Shopee and Qoo10 abroad.">파보르 제품은 아래 스토어에서 만나보실 수 있습니다. 국내는 자사몰과 주요 오픈마켓, 해외는 Shopee와 Qoo10입니다.</p>
     </div>
 
     <div class="shops">
@@ -824,6 +826,14 @@
           </a>
           <a class="shop" href="https://smartstore.naver.com/onemoreplus" target="_blank" rel="noopener">
             <span><b data-en="One More Plus">하나더플러스</b><span class="where" data-en="Naver Smart Store">네이버 스마트스토어</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+          <a class="shop" href="https://shop.coupang.com/A01340822" target="_blank" rel="noopener">
+            <span><b data-en="FAVOR">파보르</b><span class="where" data-en="Coupang">쿠팡</span></span>
+            <span class="go" aria-hidden="true">↗</span>
+          </a>
+          <a class="shop" href="https://shop.11st.co.kr/stores/1107503" target="_blank" rel="noopener">
+            <span><b data-en="FAVOR">파보르</b><span class="where" data-en="11st">11번가</span></span>
             <span class="go" aria-hidden="true">↗</span>
           </a>
         </div>
