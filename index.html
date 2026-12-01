@@ -30,7 +30,7 @@
   "name": "파보르 (FAVOR)",
   "alternateName": "FAVOR",
   "url": "https://favor2024.github.io/homepage/",
-  "sameAs": ["https://favorofficial.com", "https://www.instagram.com/favor_k.beauty/", "https://www.threads.com/@favor_k.beauty", "https://www.facebook.com/favor.kbeauty", "https://shop.coupang.com/A01340822", "https://smartstore.naver.com/onemoreplus", "https://smartstore.naver.com/_favor", "https://www.qoo10.jp/shop/SOOSHAUS"],
+  "sameAs": ["https://favorofficial.com", "https://www.instagram.com/favor_k.beauty/", "https://www.threads.com/@favor_k.beauty", "https://www.facebook.com/favor.kbeauty", "https://smartstore.naver.com/onemoreplus", "https://smartstore.naver.com/_favor", "https://www.qoo10.jp/shop/SOOSHAUS"],
   "email": "adoor.favor@gmail.com",
   "telephone": "+82-70-8058-9608",
   "foundingDate": "2024-07-02",
@@ -435,6 +435,9 @@
   .shop:hover .go { opacity: 1; }
   .shop.soon { background-color: transparent; border: 1px dashed var(--line); color: var(--muted); cursor: default; }
   .shop.soon:hover { background-color: transparent; color: var(--muted); transform: none; }
+  .shop.nolink { cursor: default; }
+  .shop.nolink:hover { background-color: var(--tint); color: var(--ink); transform: none; }
+  .shop.nolink:hover .where { color: var(--muted); }
   .shop.soon .go { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; opacity: 1; }
 
   /* ── 로드맵 ── */
@@ -829,14 +832,12 @@
             <span><b data-en="One More Plus by FAVOR">하나더플러스 by FAVOR</b><span class="where" data-en="Naver Smart Store">네이버 스마트스토어</span></span>
             <span class="go" aria-hidden="true">↗</span>
           </a>
-          <a class="shop" href="https://shop.coupang.com/A01340822" target="_blank" rel="noopener">
+          <span class="shop nolink">
             <span><b data-en="FAVOR">파보르</b><span class="where" data-en="Coupang">쿠팡</span></span>
-            <span class="go" aria-hidden="true">↗</span>
-          </a>
-          <a class="shop" href="https://shop.11st.co.kr/stores/1107503" target="_blank" rel="noopener">
+          </span>
+          <span class="shop nolink">
             <span><b data-en="FAVOR">파보르</b><span class="where" data-en="11st">11번가</span></span>
-            <span class="go" aria-hidden="true">↗</span>
-          </a>
+          </span>
         </div>
       </div>
 
