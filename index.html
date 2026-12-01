@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light only">
 <meta name="supported-color-schemes" content="light">
-<meta name="theme-color" content="#FAF9F6">
+<meta name="theme-color" content="#F4EFE8">
 <title>파보르 FAVOR — 화장품 유통</title>
 <meta name="description" content="FAVOR(파보르)는 2024년에 시작된 화장품 유통 회사입니다. 누구에게나 선물이 될 만한 좋은 화장품을 직접 골라 국내 오픈마켓과 해외 플랫폼에 공급합니다.">
 <meta property="og:type" content="website">
@@ -46,7 +46,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;500;700&family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;500;700&family=Noto+Serif+KR:wght@400;500;600;700&family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   /* ── 지마켓 산스 (SIL Open Font License) ── */
   @font-face {
@@ -72,25 +72,25 @@
   :root {
     color-scheme: only light;
 
-    /* 색은 기존 팔레트 그대로 */
-    --paper: #FAF9F6;
-    --card: #FFFFFF;
-    --line: #E8E6E1;
-    --ink: #39414E;
-    --muted: #566073;
-    --accent: #2864A0;
-    --accent-ink: #123256;
-    --accent-soft: #8CAAC8;
-    --tint: #F0F4F8;
-    --tint2: #FBFBFA;
-    --edge: rgba(27, 30, 35, 0.07);
+    /* FAVOR 브랜드 기준(2026-12): 뉴트럴 웜 베이지 + 네이비, 세리프 제목 */
+    --paper: #F4EFE8;
+    --card: #FBF9F5;
+    --line: #E4DCD1;
+    --ink: #2F2B27;
+    --muted: #6F665C;
+    --accent: #1E2B40;
+    --accent-ink: #121A28;
+    --accent-soft: #B7AA98;
+    --tint: #EDE6DC;
+    --tint2: #F8F5F0;
+    --edge: rgba(47, 43, 39, 0.07);
 
     --display: 'Cormorant Garamond', serif;
     --serif-en: 'Cormorant Garamond', serif;
     --warm: 'Gowun Batang', serif;
-    --serif-kr: 'Gmarket Sans', 'Noto Sans KR', sans-serif;
-    --mono: 'IBM Plex Mono', 'Gmarket Sans', monospace;
-    --sans: 'Gmarket Sans', 'Noto Sans KR', sans-serif;
+    --serif-kr: 'Cormorant Garamond', 'Noto Serif KR', serif;
+    --mono: 'IBM Plex Mono', 'Noto Sans KR', monospace;
+    --sans: 'Noto Sans KR', sans-serif;
 
     --r: 20px;
     --r-sm: 14px;
@@ -99,13 +99,13 @@
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; color-scheme: only light; background-color: #FAF9F6; }
+  html { scroll-behavior: smooth; color-scheme: only light; background-color: #F4EFE8; }
 
   body {
     background-color: var(--paper);
     background-image:
-      linear-gradient(rgba(40, 100, 160, 0.05) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(40, 100, 160, 0.05) 1px, transparent 1px);
+      linear-gradient(rgba(30, 43, 64, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(30, 43, 64, 0.035) 1px, transparent 1px);
     background-size: 46px 46px;
     color: var(--ink);
     font-family: var(--sans);
@@ -176,12 +176,12 @@
     -webkit-backdrop-filter: blur(18px) saturate(150%);
     backdrop-filter: blur(18px) saturate(150%);
     border-radius: var(--pill);
-    box-shadow: 0 1px 2px rgba(27, 30, 35, 0.05);
+    box-shadow: 0 1px 2px rgba(47, 43, 39, 0.05);
     transition: box-shadow 0.4s var(--ease), background-color 0.4s var(--ease);
   }
   .bar.stuck {
     background-color: rgba(255, 255, 255, 0.9);
-    box-shadow: 0 8px 30px rgba(27, 30, 35, 0.1);
+    box-shadow: 0 8px 30px rgba(47, 43, 39, 0.1);
   }
   .bar .wm {
     font-family: var(--display); font-weight: 600;
@@ -238,16 +238,16 @@
     font-size: clamp(4rem, 17vw, 12.5rem);
     line-height: 0.92; letter-spacing: 0.06em; text-indent: 0.06em;
     text-transform: uppercase;
-    color: rgba(140, 170, 200, 0.24);
+    color: rgba(183, 170, 152, 0.24);
     -webkit-text-stroke: 2px var(--accent);
   }
-  @supports not (-webkit-text-stroke: 2px #2864A0) {
+  @supports not (-webkit-text-stroke: 2px #1E2B40) {
     .hero .wordmark { color: var(--accent); }
   }
   .hero .kr {
     display: inline-block; margin-top: 24px;
     /* 워드마크 속 채움과 같은 색 */
-    background-color: rgba(140, 170, 200, 0.14); color: var(--ink);
+    background-color: rgba(183, 170, 152, 0.14); color: var(--ink);
     padding: 11px 22px; border-radius: 18px;
     line-height: 1.9; text-align: center;
   }
@@ -277,19 +277,19 @@
   .btn.fill {
     background-color: var(--accent);
     color: #FFF;
-    box-shadow: 0 4px 14px rgba(40, 100, 160, 0.12), 0 10px 34px rgba(40, 100, 160, 0.2);
+    box-shadow: 0 4px 14px rgba(30, 43, 64, 0.12), 0 10px 34px rgba(30, 43, 64, 0.2);
   }
   .btn.fill:hover {
     background-color: var(--accent-ink);
-    box-shadow: 0 6px 20px rgba(18, 50, 86, 0.15), 0 14px 40px rgba(18, 50, 86, 0.25);
+    box-shadow: 0 6px 20px rgba(18, 26, 40, 0.15), 0 14px 40px rgba(18, 26, 40, 0.25);
   }
   .btn.ghost {
     color: var(--ink); border-color: var(--line); background-color: var(--card);
-    box-shadow: 0 4px 12px rgba(27, 30, 35, 0.03), 0 8px 26px rgba(27, 30, 35, 0.05);
+    box-shadow: 0 4px 12px rgba(47, 43, 39, 0.03), 0 8px 26px rgba(47, 43, 39, 0.05);
   }
   .btn.ghost:hover {
     border-color: var(--accent); color: var(--accent);
-    box-shadow: 0 6px 16px rgba(27, 30, 35, 0.05), 0 14px 36px rgba(27, 30, 35, 0.07);
+    box-shadow: 0 6px 16px rgba(47, 43, 39, 0.05), 0 14px 36px rgba(47, 43, 39, 0.07);
   }
 
   /* 모눈 위의 십자 마커 */
@@ -334,10 +334,10 @@
     font-family: var(--display); font-weight: 500;
     font-size: clamp(3rem, 7vw, 5.2rem);
     line-height: 0.98; letter-spacing: 0.05em; text-transform: uppercase;
-    color: rgba(140, 170, 200, 0.2);
+    color: rgba(183, 170, 152, 0.2);
     -webkit-text-stroke: 1.5px var(--accent);
   }
-  @supports not (-webkit-text-stroke: 1.5px #2864A0) {
+  @supports not (-webkit-text-stroke: 1.5px #1E2B40) {
     .about .mark { color: var(--accent); }
   }
   .about .aside {
@@ -512,7 +512,7 @@
     font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase;
     transition: background-color 0.3s var(--ease);
   }
-  .spec .cap:hover { background-color: #E7EEF6; }
+  .spec .cap:hover { background-color: #EDE6DC; }
   .spec .cap > span:first-child i { font-style: normal; color: var(--accent); margin-right: 10px; }
   .spec .cap b { color: var(--ink); font-weight: 500; }
   .capr { display: inline-flex; align-items: center; gap: 12px; }
@@ -583,7 +583,7 @@
     padding: 12px 15px; resize: vertical;
     transition: border-color 0.3s var(--ease), background-color 0.3s var(--ease);
   }
-  .field input::placeholder, .field textarea::placeholder { color: #9AA1AC; }
+  .field input::placeholder, .field textarea::placeholder { color: #A39A8F; }
   .field input:focus, .field textarea:focus {
     outline: none; border-color: var(--accent);
   }
@@ -650,9 +650,9 @@
     .btn { padding: 12px 22px; font-size: 0.86rem; }
   }
   @media (prefers-color-scheme: dark) {
-    html, body { background-color: #FAF9F6; color: #1B1E23; }
-    .panel { background-color: #FFFFFF; }
-    .dark { background-color: #123256; color: #FFFFFF; }
+    html, body { background-color: #F4EFE8; color: #2F2B27; }
+    .panel { background-color: #FBF9F5; }
+    .dark { background-color: #121A28; color: #FFFFFF; }
   }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
@@ -812,7 +812,7 @@
   <section class="panel" id="shops">
     <div class="head reveal">
       <span class="eyebrow mono"><i>04</i>Where to buy</span>
-      <h2 data-en="Our products are <em>a click away</em>,<br>wherever you shop.">편한 곳에서<br><em>바로 구매</em>하실 수 있습니다.</h2>
+      <h2 data-en="Handpicked K-beauty,<br><em>wherever you shop</em>.">직접 고른 정품 K-뷰티,<br><em>가까운 곳에서</em> 만나보세요.</h2>
       <p class="note" data-en="You can find our products at the stores below — our own store and Korea’s open marketplaces at home, Shopee and Qoo10 abroad.">파보르 제품은 아래 스토어에서 만나보실 수 있습니다. 국내는 자사몰과 주요 오픈마켓, 해외는 Shopee와 Qoo10입니다.</p>
     </div>
 
@@ -837,6 +837,9 @@
           </span>
           <span class="shop nolink">
             <span><b data-en="FAVOR">파보르</b><span class="where" data-en="11st">11번가</span></span>
+          </span>
+          <span class="shop nolink">
+            <span><b data-en="FAVOR">파보르</b><span class="where" data-en="Gmarket · Auction">지마켓 · 옥션</span></span>
           </span>
         </div>
       </div>
